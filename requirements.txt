@@ -1,0 +1,6 @@
+scrapy
+fastapi
+uvicorn
+pandas
+sqlalchemy
+requests
